@@ -1,3 +1,3 @@
 # Contents
 
-* [GitHub Deployer Chroot Jail](github-jail)
+* [GitHub Deployer Chroot Jail](GitHub-Actions-Chroot-Jail)
