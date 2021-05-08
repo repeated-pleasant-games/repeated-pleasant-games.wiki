@@ -40,7 +40,7 @@ Built-in shell commands, such as `echo`, `kill`, and `jobs` have been aliased to
 
 ### Blocking Direct Execution of `ash`
 
-The command `ash` have been aliased to `printf ''`. This prevents the `github` user from starting an `ash` shell. **This does not prevent `/bin/ash` from being invoked!**
+The command `ash` has been aliased to to a no-op. This prevents the `github` user from starting an `ash` shell. **This does not prevent `/bin/ash` from being invoked!**
 
 ### SUID Permissions Revoked
 
